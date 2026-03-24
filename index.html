@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Degreat | Techy</title>
+    <link rel="stylesheet" href="./style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!--This is the header section. 
+    It has three section in it. 
+    The first containing the nav links, 
+    the second containing the logo, 
+    and the last containing search bar and email -->
+    <header>
+      <div class="navbar">
+        <div class="navbar_link">
+          <nav>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#category">Shop Now</a></li>
+              <li><a href="#footer">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="nav_logo">
+          <h1>DEGREAT</h1>
+          <p>Techy</p>
+        </div>
+        <div class="nav_bar_search">
+          <button class="search-btn">
+            <i class="fa fa-search" aria-hidden="true"></i>
+          </button>
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M2.25 13.5h3.86a2.25 2.25 0 0 1 2.012 1.244l.256.512a2.25 2.25 0 0 0 2.013 1.244h3.218a2.25 2.25 0 0 0 2.013-1.244l.256-.512a2.25 2.25 0 0 1 2.013-1.244h3.859m-19.5.338V18a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18v-4.162c0-.224-.034-.447-.1-.661L19.24 5.338a2.25 2.25 0 0 0-2.15-1.588H6.911a2.25 2.25 0 0 0-2.15 1.588L2.35 13.177a2.25 2.25 0 0 0-.1.661Z"
+            />
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <!-- 
+     Hero Section
+- Split into three subsections:
+- Left image: Wireless headphones.
+- Center text: Title "EARPHONE BUNDLE", description of available products, and a "Shop Now" button.
+- Right image: A man wearing headphones.
+- This section acts as the main promotional banner.
+    -->
+    <section class="hero" id="hero">
+      <div class="hero_first_section">
+        <img src="./images/Wireless_Headphones.png" alt="" />
+      </div>
+
+      <div class="hero_second_section">
+        <h1>EARPHONE BUNDLE</h1>
+        <p>Iphone, Earphone, Macbook, Mac & Speaker Available</p>
+        <a href="#">Shop Now</a>
+      </div>
+
+      <div class="hero_third_section">
+        <img src="./images/man_headphone.png" alt="" />
+      </div>
+    </section>
+
+    <!--
+    🛍️ Best Seller Section
+- Title: Best Seller.
+- Displays four product cards:
+- Earphone – Compact wireless earphones with immersive sound.
+- Headphone – Noise‑canceling headphones with premium sound.
+- Soft Blue MacBook – Apple laptop with premium design.
+- Speaker – Portable speaker with deep bass.
+- Each product card includes:
+- Product image.
+- "Sale" tag.
+- Product name and description.
+- "Shop Now!" button.
+    -->
+    <section class="seller" id="seller">
+      <h1 class="best">Best Seller</h1>
+      <div class="all_best_sells">
+        <div class="cont_seller">
+          <div class="product_image">
+            <img
+              class="seller_img"
+              src="./images/Earphone.png"
+              alt="Earphone"
+            />
+            <p class="sale">Sale</p>
+          </div>
+          <h2 class="product">Earphone</h2>
+          <p>
+            Compact wireless earphones
+            <br />
+            delivering immersive sound,
+            <br />
+            deep bass, and noise cancellation.
+          </p>
+          <a class="shop" href="">Shop Now!</a>
+        </div>
+
+        <div class="cont_seller">
+          <div class="product_image">
+            <img
+              class="seller_img"
+              src="./images/Wireless_Headphones.png"
+              alt="headphones"
+            />
+            <p class="sale">Sale</p>
+          </div>
+          <h2 class="product">Headphone</h2>
+          <p>
+            Immersive noise-canceling headphones
+            <br />
+            delivering premium wireless sound with <br />all-day comfort.
+          </p>
+          <a class="shop" href="">Shop Now!</a>
+        </div>
+
+        <div class="cont_seller">
+          <div class="product_image">
+            <img
+              class="seller_img"
+              src="./images/Soft_Blue_MacBook-preview.png"
+              alt="iphone_image"
+            />
+            <p class="sale">Sale</p>
+          </div>
+          <h2 class="product">Soft_Blue_MacBook</h2>
+          <p>
+            Apple's iPhone: An advanced touchscreen
+            <br />
+            smartphone combining premium design,
+            <br />
+            powerful performance, and ecosystem
+          </p>
+          <a class="shop" href="">Shop Now!</a>
+        </div>
+
+        <div class="cont_seller">
+          <div class="product_image">
+            <img
+              class="seller_img"
+              src="./images/Speaker_img.png"
+              alt="speaker"
+            />
+            <p class="sale">Sale</p>
+          </div>
+          <h2 class="product">Speaker</h2>
+          <p>
+            Crystal-clear audio, deep bass,
+            <br />
+            and portable design for immersive sound.
+            <br />
+            portable design for immersive sound.
+          </p>
+          <a class="shop" href="">Shop Now!</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+📂 Category Section
+- Title: Shop by category.
+- Displays three categories:
+- Headphone.
+- Earbuds.
+- Laptop.
+- Each category has:
+- Product image.
+- Text label.
+- Arrow icon (Font Awesome).
+    -->
+    <section class="category" id="category">
+      <p class="category_head">Shop by category</p>
+      <div class="category_shop">
+        <div class="category_cont">
+          <div class="product_category_image">
+            <img class="category_img" src="./images/Earphone.png" alt="" />
+          </div>
+          <div class="cat_text">
+            <p>Headphone</p>
+            <i class="fa-solid fa-arrow-right blue-icon"></i>
+          </div>
+        </div>
+
+        <div class="category_cont">
+          <div class="product_category_image">
+            <img
+              class="category_img"
+              src="./images/Wireless_Headphones.png"
+              alt=""
+            />
+          </div>
+          <div class="cat_text">
+            <p>Earbuds</p>
+            <i class="fa-solid fa-arrow-right blue-icon"></i>
+          </div>
+        </div>
+
+        <div class="category_cont">
+          <div class="product_category_image">
+            <img
+              class="category_img"
+              src="./images/Soft_Blue_MacBook-preview.png"
+              alt=""
+            />
+          </div>
+          <div class="cat_text">
+            <p>Laptop</p>
+            <i class="fa-solid fa-arrow-right blue-icon"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--
+    📌 Footer Section
+- Divided into four columns:
+- Brand Info: "De-Great Techy" with a description of product quality and reliability.
+- Products List: Earphone, iPhone, Headphone, Electric gadget, Telephone, Appliances.
+- Company Info: About us, Contact, Product details, FAQ, Presskit.
+- Resources: Documentation, Help centre, Community, Static page.
+    -->
+    <footer id="footer">
+      <div class="footer_design">
+        <div class="first_section">
+          <h1>De-Great</h1>
+          <p class="techy">Techy</p>
+          <p>
+            Our innovative products are designed
+            <br />
+            with precision and care to <br />
+            elevate your everyday experience <br />
+            through quality, reliability, and style.
+          </p>
+        </div>
+        <div class="second_section">
+          <h1>Products</h1>
+          <div class="products">
+            <p>Earphone</p>
+            <p>Iphone</p>
+            <p>Headphone</p>
+            <p>Electric gadget</p>
+            <p>Telephone</p>
+            <p>Appliances</p>
+          </div>
+        </div>
+        <div class="third_section">
+          <h1>Company</h1>
+          <div class="products">
+            <p>About us</p>
+            <p>Contact</p>
+            <p>Product details</p>
+            <p>Faq</p>
+            <p>Contact</p>
+            <p>Appliances</p>
+            <p>Presskit</p>
+          </div>
+        </div>
+        <div class="forth_section">
+          <h1>Resources</h1>
+          <div class="products">
+            <p>Documentation</p>
+            <p>Help centre</p>
+            <p>Community</p>
+            <p>Static page</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
