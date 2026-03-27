@@ -71,7 +71,33 @@
             />
           </svg>
         </div>
+        <div class="toggle_btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="dropdown_menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#category">Shop Now</a></li>
+          <li><a href="#footer">Contact</a></li>
+          <div class="search-btn">
+            <i class="fa fa-search" aria-hidden="true"></i>
+          </div>
+        </div>
       </div>
+      <script>
+        const toggleButton = document.querySelector(".toggle_btn");
+        const toggleButtonIcon = document.querySelector(".toggle_btn i");
+        const dropdownMenu = document.querySelector(".dropdown_menu");
+
+        toggleButton.onclick = function () {
+          dropdownMenu.classList.toggle("open");
+          const isOpen = dropdownMenu.classList.contains("open");
+
+          toggleButtonIcon.classList = isOpen
+            ? "fa-solid fa-xmark"
+            : "fa-solid fa-bars";
+        };
+      </script>
     </header>
 
     <!-- 

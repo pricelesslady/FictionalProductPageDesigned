@@ -1,429 +1,620 @@
-    *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    }
-
-    body{
-    font-family: "Google Sans", sans-serif;
-    width: 1440;
-    }
-
-    .navbar{
-    padding: 15px;
-    display: flex;
-    align-items: center;
-    background-color: white;      
-    } 
-    nav ul{
-    display: flex;
-    align-items: center;
-    flex-direction: row;
-    gap: 12px;
-    list-style-type: none;
-    }
-
-    nav li a{
-    text-decoration: none;
-    color: black;
-    }
-
-    .nav_bar_search{
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-    svg{
-    width: 40px;
-    }
-    }
-
-    .nav_logo{
-    h1{
-    font-size: 25px;
-    font-weight: 700;
-    text-transform: uppercase;
-    }
-    p{
-    margin-top: -10px;
-    text-align: center;
-    text-transform: uppercase;
-    }
-    }
-
-
-    .search-btn {
-    background-color: #fff;
-    border: none;
-    padding: 10px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-    }
-
-    .search-btn:hover {
-    background-color: #f0f0f0;
-    transform: scale(1.05);
-    }
-
-    .search-btn i {
-    font-size: 16px;
-    color: #333;
-    }
-
-    /*This is the hero section*/
-
-    .hero {
-    background: linear-gradient(to right, silver 0%, white 50%, silver 100%);
-    color: #333;
-    display: flex;
-    align-items: center;
-    position: relative;
-    text-align: center;
-    padding: 0 40px; /* add spacing inside hero */
-    }
-
-    .hero .hero_second_section{
-    position: relative; 
-    right: 80px;
-
-    }
-    .hero .hero_second_section a{
-    text-decoration: none;
-    padding: 15px;
-    background-color: black;
-    color: white;
-
-
-    }
-
-    .hero .hero_second_section h1 {
-    font-size: 40px;
-    white-space: nowrap;
-
-    }
-
-    .hero .hero_second_section p {
-    white-space: nowrap;
-    margin-bottom: 30px;
-    }
-
-    .hero .hero_third_section {
-    position: relative;   /* no need for absolute */
-    max-width: 200px;    
-    right: 110px; /* control image size */
-    bottom: 0;
-    }
-
-    /*This is the best sells section*/
-    .seller{
-    text-align: center;
-    margin-top: 19px;
-
-    .best{
-    font-weight: 800;
-    font-size: 40px;
-    text-transform: uppercase;
-    }
-    }
-
-    .all_best_sells{
-    display: flex;
-    justify-content: space-around;
-    }
-
-    .cont_seller{
-    display: flex;
-    flex-direction: column;
-
-    }
-
-    .product{
-    text-align: left;
-    font-size: 25px;
-    }
-    p{
-    text-align: left;
-    font-size: 12px;
-    }
-
-
-    .product_image{
-    background: linear-gradient(to right, silver 0%, white 50%, silver 100%);
-    position: relative;
-    height: 250px;
-    width: 250px;
-    }
-
-    .seller_img{
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50% );
-    width: 100%;
-    object-fit: contain;
-    }
-
-    .sale{
-    position: absolute;
-    left: 6px;
-    padding: 12px;
-    background-color: black;
-    bottom: 1px;
-    color: white;
-    border-radius: 40px;
-    }
-
-    .shop{
-    margin-top: -12px;
-    text-decoration: none;
-    padding: 10px;
-    color: white;  
-    background: linear-gradient(135deg, #1e3c72, #2a5298, #ffffff);
-    }
-
-    /*This is the category section*/
-    .category{
-    text-align: center;
-    margin-top: 19px;
-    align-items: center;
-    }
-
-    .category_head{
-    text-align: center;
-    font-weight: 800;
-    font-size: 40px;
-    text-transform: uppercase;
-    }
-
-    .category_shop {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    max-width: 800px; /* Prevents columns from expanding too far */
-    margin: 0 auto; /* Centers the 800px box */
-    }
-
-    .category_cont{
-    display: flex;
-    flex-direction: column;
-    }
-    .product_category_image{
-    background: linear-gradient(to right, silver 0%, white 50%, silver 100%);
-    position: relative;
-    height: 250px;
-    width: 250px;
-    }
-
-    .category_img{
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50% );
-    width: 100%;
-    object-fit: contain;
-    }
-
-    .cat_text{
-    display: flex;
-    gap: 10px;
-    }
-    .blue-icon{
-    color: #007bff; 
-    }
-
-    /*This is the footer section*/
-    footer{
-    background-color: hsl(215, 50%, 12%);
-    color: white;
-    }
-
-    .footer_design{
-    display: flex;
-    justify-content: space-around;
-    }
-
-    .first_section{
-    margin-top: 40px;
-
-    h1{
-    /* 1. The HSL Gradient (Silver to Deep Blue to Bright Cyan) */
-    background: linear-gradient(135deg, 
-    hsl(0, 0%, 75%) 0%,    /* Silver */
-    hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
-    hsl(190, 100%, 50%) 100% /* Electric Cyan */
-    );
-
-    /* 2. The "Magic" to apply it ONLY to the text */
-    -webkit-background-clip: text;
-    background-clip: text;
-
-    /* 3. Make the default text color transparent so the gradient shows through */
-    color: transparent;
-
-    /* 4. Make it bold so the colors are easy to see */
-    font-weight: 900;
-    font-size: 40px; 
-    display: inline-block;
-    }
-    .techy{
-    text-align: center;
-    color: hsl(220, 80%, 50%);
-    margin-top: -15px;
-    font-size: 25px;
-    text-transform: uppercase;
-    }
-    p{
-    background: linear-gradient(135deg, 
-    hsl(0, 0%, 75%) 0%,    /* Silver */
-    hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
-    hsl(190, 100%, 50%) 100% /* Electric Cyan */
-    );
-
-    /* 2. The "Magic" to apply it ONLY to the text */
-    -webkit-background-clip: text;
-    background-clip: text;
-
-    /* 3. Make the default text color transparent so the gradient shows through */
-    color: transparent;
-    }
-
-
-    }
-    .second_section{
-    margin-top: 40px;
-    h1{
-    text-transform: uppercase;
-    background: linear-gradient(135deg, 
-    hsl(0, 0%, 75%) 0%,    /* Silver */
-    hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
-    hsl(190, 100%, 50%) 100% /* Electric Cyan */
-    );
-
-    /* 2. The "Magic" to apply it ONLY to the text */
-    -webkit-background-clip: text;
-    background-clip: text;
-
-    /* 3. Make the default text color transparent so the gradient shows through */
-    color: transparent;
-    font-size: 20px;
-    }
-    }
-
-    .third_section{
-    margin-top: 40px;
-    h1{
-    text-transform: uppercase;
-    background: linear-gradient(135deg, 
-    hsl(0, 0%, 75%) 0%,    /* Silver */
-    hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
-    hsl(190, 100%, 50%) 100% /* Electric Cyan */
-    );
-
-    /* 2. The "Magic" to apply it ONLY to the text */
-    -webkit-background-clip: text;
-    background-clip: text;
-
-    /* 3. Make the default text color transparent so the gradient shows through */
-    color: transparent;
-    font-size: 20px;
-    }
-    }
-
-    .forth_section{
-    margin-top: 40px;
-    h1{
-    text-transform: uppercase;
-    background: linear-gradient(135deg, 
-    hsl(0, 0%, 75%) 0%,    /* Silver */
-    hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
-    hsl(190, 100%, 50%) 100% /* Electric Cyan */
-    );
-
-    /* 2. The "Magic" to apply it ONLY to the text */
-    -webkit-background-clip: text;  
-    background-clip: text;
-
-    /* 3. Make the default text color transparent so the gradient shows through */
-    color: transparent;
-    font-size: 20px;
-    }
-    }
-
-
-    @media screen and (max-width :576px){
-    .hero{
-    flex-direction: column;
-
-    }
-
-    .hero_second_section{
-    left: 25px;
-    margin: 0 auto;
-    justify-content: center;
-    }
-
-    .all_best_sells{
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    width: 550px;
-    gap: 10px;
-    margin: 0 auto;
-
-
-    }
-
-    .best{
-    font-size: 20px;
-    }
-
-    .category_head{
-    font-size: 20px;
-    }
-    .category_shop{
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    width: 550px;
-    gap: 10px;
-    margin: 0 auto;
-
-    }
-
-    .first_section{
-    display: flex;
-    flex-direction: column;
-    gap: -15px;
-
-    h1{
-    font-size: 25px;
-    }
-    .techy{
-    font-size: 12px;
-    text-align: center;
-    align-items: center;
-    }
-    }
-    .second_section{
-    h1{
-    font-size: 12px;
-    }
-    }
-
-    .third_section{
-    h1{
-    font-size: 12px;
-    }
-    }
-    .forth_section{
-    h1{
-    font-size: 12px;
-    }
-    }
-
-
-
-
-
-
-
-    }
-
-    
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+
+        body{
+        font-family: "Google Sans", sans-serif;
+        width: 1440;
+        }
+
+
+        .navbar{
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        background-color: white;      
+        } 
+        nav ul{
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 12px;
+        list-style-type: none;
+        }
+
+        nav li a{
+        text-decoration: none;
+        color: black;
+        }
+
+
+        .nav_bar_search{
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        svg{
+        width: 40px;
+        }
+        }
+
+        .nav_logo{
+        h1{
+        font-size: 25px;
+        font-weight: 700;
+        text-transform: uppercase;
+        }
+        p{
+        margin-top: -10px;
+        text-align: center;
+        text-transform: uppercase;
+        }
+        }
+
+        .navbar .toggle_btn{
+        color: gray;
+        font-size: 25px;
+        cursor: pointer;
+        display: none;
+        }
+
+        /*Dropdown menu*/
+
+        .dropdown_menu{
+        display: none;
+        position: absolute;
+        right: 50px;
+        top: 60px;
+        z-index: 5;
+        height: 0;
+        width: 300px;
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(15px);
+        border-radius: 10px;
+        overflow: hidden;
+        transition: height 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .dropdown_menu li a{
+        text-decoration: none;
+        color: black;
+        }
+        .dropdown_menu li{
+        list-style: none;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+
+        .dropdown_menu .search-btn{
+        text-align: center;
+        }
+
+        .dropdown_menu.open{
+        height: 240px;
+        }
+
+        .search-btn {
+        background-color: #fff;
+        border: none;
+        padding: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .search-btn:hover {
+        background-color: #f0f0f0;
+        transform: scale(1.05);
+        }
+
+        .search-btn i {
+        font-size: 16px;
+        color: #333;
+        }
+
+        /*This is the hero section*/
+
+        .hero {
+        background: linear-gradient(to right, silver 0%, white 50%, silver 100%);
+        color: #333;
+        display: flex;
+        align-items: center;
+        position: relative;
+        text-align: center;
+        padding: 0 40px; /* add spacing inside hero */
+        }
+
+        .hero .hero_second_section{
+        position: relative; 
+        right: 80px;
+
+        }
+        .hero .hero_second_section a{
+        text-decoration: none;
+        padding: 15px;
+        background-color: black;
+        color: white;
+
+
+        }
+
+        .hero .hero_second_section h1 {
+        font-size: 40px;
+        white-space: nowrap;
+
+        }
+
+        .hero .hero_second_section p {
+        white-space: nowrap;
+        margin-bottom: 30px;
+        }
+
+        .hero .hero_third_section {
+        position: relative;   /* no need for absolute */
+        max-width: 200px;    
+        right: 110px; /* control image size */
+        bottom: 0;
+        }
+
+        /*This is the best sells section*/
+        .seller{
+        text-align: center;
+        margin-top: 19px;
+
+        .best{
+        font-weight: 800;
+        font-size: 40px;
+        text-transform: uppercase;
+        }
+        }
+
+        .all_best_sells{
+        display: flex;
+        justify-content: space-around;
+        }
+
+        .cont_seller{
+        display: flex;
+        flex-direction: column;
+
+        }
+
+        .product{
+        text-align: left;
+        font-size: 25px;
+        }
+        p{
+        text-align: left;
+        font-size: 12px;
+        }
+
+
+        .product_image{
+        background: linear-gradient(to right, silver 0%, white 50%, silver 100%);
+        position: relative;
+        height: 250px;
+        width: 250px;
+        }
+
+        .seller_img{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50% );
+        width: 100%;
+        object-fit: contain;
+        }
+
+        .sale{
+        position: absolute;
+        left: 6px;
+        padding: 12px;
+        background-color: black;
+        bottom: 1px;
+        color: white;
+        border-radius: 40px;
+        }
+
+        .shop{
+        margin-top: -12px;
+        text-decoration: none;
+        padding: 10px;
+        color: white;  
+        background: linear-gradient(135deg, #1e3c72, #2a5298, #ffffff);
+        }
+
+        /*This is the category section*/
+        .category{
+        text-align: center;
+        margin-top: 19px;
+        align-items: center;
+        }
+
+        .category_head{
+        text-align: center;
+        font-weight: 800;
+        font-size: 40px;
+        text-transform: uppercase;
+        }
+
+        .category_shop {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 800px; /* Prevents columns from expanding too far */
+        margin: 0 auto; /* Centers the 800px box */
+        }
+
+        .category_cont{
+        display: flex;
+        flex-direction: column;
+        }
+        .product_category_image{
+        background: linear-gradient(to right, silver 0%, white 50%, silver 100%);
+        position: relative;
+        height: 250px;
+        width: 250px;
+        }
+
+        .category_img{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50% );
+        width: 100%;
+        object-fit: contain;
+        }
+
+        .cat_text{
+        display: flex;
+        gap: 10px;
+        }
+        .blue-icon{
+        color: #007bff; 
+        }
+
+        /*This is the footer section*/
+        footer{
+        background-color: hsl(215, 50%, 12%);
+        color: white;
+        }
+
+        .footer_design{
+        display: flex;
+        justify-content: space-around;
+        }
+
+        .first_section{
+        margin-top: 40px;
+
+        h1{
+        /* 1. The HSL Gradient (Silver to Deep Blue to Bright Cyan) */
+        background: linear-gradient(135deg, 
+        hsl(0, 0%, 75%) 0%,    /* Silver */
+        hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
+        hsl(190, 100%, 50%) 100% /* Electric Cyan */
+        );
+
+        /* 2. The "Magic" to apply it ONLY to the text */
+        -webkit-background-clip: text;
+        background-clip: text;
+
+        /* 3. Make the default text color transparent so the gradient shows through */
+        color: transparent;
+
+        /* 4. Make it bold so the colors are easy to see */
+        font-weight: 900;
+        font-size: 40px; 
+        display: inline-block;
+        }
+        .techy{
+        text-align: center;
+        color: hsl(220, 80%, 50%);
+        margin-top: -15px;
+        font-size: 25px;
+        text-transform: uppercase;
+        }
+        p{
+        background: linear-gradient(135deg, 
+        hsl(0, 0%, 75%) 0%,    /* Silver */
+        hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
+        hsl(190, 100%, 50%) 100% /* Electric Cyan */
+        );
+
+        /* 2. The "Magic" to apply it ONLY to the text */
+        -webkit-background-clip: text;
+        background-clip: text;
+
+        /* 3. Make the default text color transparent so the gradient shows through */
+        color: transparent;
+        }
+
+
+        }
+        .second_section{
+        margin-top: 40px;
+        h1{
+        text-transform: uppercase;
+        background: linear-gradient(135deg, 
+        hsl(0, 0%, 75%) 0%,    /* Silver */
+        hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
+        hsl(190, 100%, 50%) 100% /* Electric Cyan */
+        );
+
+        /* 2. The "Magic" to apply it ONLY to the text */
+        -webkit-background-clip: text;
+        background-clip: text;
+
+        /* 3. Make the default text color transparent so the gradient shows through */
+        color: transparent;
+        font-size: 20px;
+        }
+        }
+
+        .third_section{
+        margin-top: 40px;
+        h1{
+        text-transform: uppercase;
+        background: linear-gradient(135deg, 
+        hsl(0, 0%, 75%) 0%,    /* Silver */
+        hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
+        hsl(190, 100%, 50%) 100% /* Electric Cyan */
+        );
+
+        /* 2. The "Magic" to apply it ONLY to the text */
+        -webkit-background-clip: text;
+        background-clip: text;
+
+        /* 3. Make the default text color transparent so the gradient shows through */
+        color: transparent;
+        font-size: 20px;
+        }
+        }
+
+        .forth_section{
+        margin-top: 40px;
+        h1{
+        text-transform: uppercase;
+        background: linear-gradient(135deg, 
+        hsl(0, 0%, 75%) 0%,    /* Silver */
+        hsl(220, 80%, 50%) 50%, /* Deep Tech Blue */
+        hsl(190, 100%, 50%) 100% /* Electric Cyan */
+        );
+
+        /* 2. The "Magic" to apply it ONLY to the text */
+        -webkit-background-clip: text;  
+        background-clip: text;
+
+        /* 3. Make the default text color transparent so the gradient shows through */
+        color: transparent;
+        font-size: 20px;
+        }
+        }
+
+
+        @media screen and (max-width :576px){
+        .hero{
+        flex-direction: column;
+        }
+
+        .dropdown_menu{
+        display: block;
+        }
+
+        .navbar_link ,.nav_bar_search{
+        display: none;
+        }
+
+        .navbar .toggle_btn{
+        display: block;
+        }
+
+
+        .hero_second_section{
+        left: 25px;
+        margin: 0 auto;
+        justify-content: center;
+        }
+
+        .all_best_sells{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        width: 550px;
+        gap: 10px;
+        margin: 0 auto;
+        }
+
+        .best{
+        font-size: 20px;
+        }
+
+        .category_head{
+        font-size: 20px;
+        }
+        .category_shop{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        width: 550px;
+        gap: 10px;
+        margin: 0 auto;
+
+        }
+
+        .first_section{
+        display: flex;
+        flex-direction: column;
+        gap: -15px;
+
+        h1{
+        font-size: 25px;
+        }
+        .techy{
+        font-size: 12px;
+        text-align: center;
+        align-items: center;
+        }
+        }
+        .second_section{
+        h1{
+        font-size: 12px;
+        }
+        }
+
+        .third_section{
+        h1{
+        font-size: 12px;
+        }
+        }
+        .forth_section{
+        h1{
+        font-size: 12px;
+        }
+        }
+        }
+        @media screen and (max-width :376px){
+        body{
+        width: 100%;
+        box-sizing: border-box;
+        }
+        .hero{
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        background-color: #333;
+        overflow: hidden;   
+        }
+        .hero .hero_second_section{
+        position: relative; 
+        right: 45px;
+
+        h1{
+        font-size: 25px;
+        }
+        }
+
+        .hero .hero_third_section {
+        position: relative;   /* no need for absolute */
+        width: 100%;
+        max-width: 100px;
+        right: 220px;
+        }
+
+        .seller{
+        .best{
+        font-size:20px;
+        }
+        }
+
+        .all_best_sells{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        }
+
+        .category_cont{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        }
+
+        .category_shop{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        }
+
+        }
+
+
+
+
+        /**/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
